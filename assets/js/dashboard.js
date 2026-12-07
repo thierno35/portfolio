@@ -1,6 +1,6 @@
 /**
  * Dashboard & Network Operations Center (NOC) Telemetry JS
- * Portfolio IT Hybride - Alexandre Martin
+ * Portfolio IT Hybride - Thierno Sadou DIALLO
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -140,7 +140,7 @@ function initDispatchForm() {
           Merci pour votre message ! Je réponds généralement en moins de 24h ouvrées.<br>
           <em>Une copie directe peut également être envoyée via votre client mail :</em>
         </p>
-        <a href="mailto:alexandre.martin.it@proton.me?subject=[${encodeURIComponent(role || 'Contact Portfolio')}] - ${encodeURIComponent(name)}&body=${encodeURIComponent(msg)}" 
+        <a href="mailto:moi@thiernolab-it.fr?subject=[${encodeURIComponent(role || 'Contact Portfolio')}] - ${encodeURIComponent(name)}&body=${encodeURIComponent(msg)}" 
            class="btn btn-primary btn-sm" style="margin-top: 0.6rem;">
           Ouvrir dans mon client mail &rarr;
         </a>
